@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Skechers Hot Chocolate Run",
+    "when": "2027-01-10",
+    "location": "San Francisco, California",
+    "distance": "10k",
+    "url": "https://hotchocolate15k.com/city/san-francisco/?utm_source=google&utm_medium=cpc&utm_campaign=24611917370&utm_content=&intent=brand&gad_source=1&gad_campaignid=24611944046&gbraid=0AAAAADyRe8pmsQdQD_4_azXZVaj0U00pR&gclid=EAIaIQobChMIn4i_-JftmAMVqimtBh2nyBE-EAAYASAAEgJbufD_BwE"
+  },
+  {
+    "name": "Bay to Breakers",
+    "when": "2027-05-16",
+    "location": "San Francisco, California",
+    "distance": "12k or 15k"
+  },
+  {
+    "name": "Hapalua Half Marathon",
+    "when": "2027-04-11",
+    "location": "Honolulu, Hawaii",
+    "distance": "13.1"
+  },
+  {
+    "name": "Santa Barbara Wine Country Half Marathon",
+    "when": "2027-05-08",
+    "location": "Solvang, California",
+    "distance": "13.1"
+  },
+  {
+    "name": "Brooklyn Bridge Half",
+    "when": "2027-05-15",
+    "location": "New York City, New York",
+    "distance": "13.1"
+  },
+  {
+    "name": "North Olympic Discovery Half",
+    "when": "2027-06",
+    "location": "Washington",
+    "distance": "13.1"
+  },
+  {
+    "name": "Twin Cities Marathon",
+    "when": "2027-10",
+    "location": "Minnesota",
+    "distance": "26.2",
+    "note": "Alternate to the San Francisco Marathon"
+  },
+  {
+    "name": "Monterey Half Marathon",
+    "when": "2027-11-14",
+    "location": "Monterey, California",
+    "distance": "13.1"
+  },
+  {
+    "name": "Silicon Valley Turkey Trot",
+    "when": "2027-11-25",
+    "location": "Silicon Valley, California",
+    "distance": "10k"
+  },
+  {
+    "name": "Santa Run",
+    "year": 2027,
+    "location": "Silicon Valley, California",
+    "distance": "5k"
+  },
+  {
+    "name": "Minnesota race TBD",
+    "location": "Minnesota",
+    "distance": "5k or 10k",
+    "note": "Notion says January 2026 under 2028 options; check the year"
+  },
+  {
+    "name": "Austin International Half",
+    "when": "2028-01",
+    "location": "Austin, Texas",
+    "distance": "13.1"
+  },
+  {
+    "name": "Champaign Half Marathon TBD",
+    "when": "2028-04",
+    "location": "Champaign, Illinois",
+    "distance": "13.1"
+  },
+  {
+    "name": "Chicago Marathon",
+    "when": "2028-10",
+    "location": "Chicago, Illinois",
+    "distance": "26.2",
+    "note": "Option alongside Twin Cities"
+  },
+  {
+    "name": "Twin Cities Marathon",
+    "when": "2028-10",
+    "location": "Minnesota",
+    "distance": "26.2",
+    "note": "Alternate to Chicago"
+  },
+  {
+    "name": "New York City Marathon",
+    "when": "2028-11",
+    "location": "New York City, New York",
+    "distance": "26.2",
+    "note": "Tentative; alternative to Honolulu"
+  },
+  {
+    "name": "Honolulu Marathon",
+    "when": "2028-12",
+    "location": "Honolulu, Hawaii",
+    "distance": "26.2",
+    "note": "Tentative; alternative to New York City"
+  },
+  {
+    "name": "Silicon Valley Turkey Trot",
+    "year": 2028,
+    "location": "Silicon Valley, California",
+    "distance": "10k"
+  },
+  {
+    "name": "Santa Run",
+    "year": 2028,
+    "location": "Silicon Valley, California",
+    "distance": "5k"
+  }
+]
