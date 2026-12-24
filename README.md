@@ -1,4 +1,4 @@
-# Find your next race
+# Ollama apps - local serving and inference
 
 A local Ollama project with a minimal Python chat demo and a Streamlit app for managing and searching a personal race calendar. Both use Gemma 4 E2B (`gemma4:e2b`) running on your machine.
 
@@ -14,7 +14,7 @@ python3 -m venv .venv
 
 Downloading the model and installing dependencies require internet access. Once set up, the apps run locally without an Ollama API key or web search.
 
-## Run the terminal demo
+## Run the terminal demo with building an application
 
 ```bash
 .venv/bin/python app.py
@@ -22,7 +22,7 @@ Downloading the model and installing dependencies require internet access. Once 
 
 Enter a question at the prompt. The script sends it to your local Ollama server, prints the reply, and exits.
 
-## Run the race finder
+## Run the race finder custom app that uses tool calling
 
 ```bash
 .venv/bin/python -m streamlit run race_app.py --server.address 127.0.0.1
